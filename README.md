@@ -4,7 +4,7 @@ A modern web application that uses AI to optimize and professionalize your promp
 
 ## Features
 
-- **AI-Powered Optimization**: Uses Ollama with Gemma 3.4B model to transform raw prompts into professional ones
+- **AI-Powered Optimization**: Uses Ollama with Gemma 3 4B (`gemma3:4b`) model to transform raw prompts into professional ones
 - **Modern UI**: Animated React frontend with glassmorphism design
 - **Cross-Platform**: Works on Windows, macOS, and Linux
 - **FastAPI Backend**: Robust Python backend with CORS support
@@ -82,7 +82,7 @@ The backend provides a REST API:
 
 - **Backend**: FastAPI with Ollama integration
 - **Frontend**: React with Framer Motion animations
-- **AI Model**: Gemma 3.4B via Ollama
+- **AI Model**: Gemma 3 4B (`gemma3:4b`) via Ollama
 
 ## Troubleshooting
 
